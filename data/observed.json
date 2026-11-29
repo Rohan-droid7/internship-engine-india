@@ -279,7 +279,7 @@
    "cycles": {
     "Summer 2027": {
      "first_posted": "2026-10-01",
-     "count": 301
+     "count": 302
     }
    }
   },
@@ -522,7 +522,7 @@
    "cycles": {
     "Fall 2026": {
      "first_posted": "2026-11-10",
-     "count": 128
+     "count": 129
     }
    }
   },
@@ -720,7 +720,7 @@
    "cycles": {
     "Summer 2027": {
      "first_posted": "2026-11-18",
-     "count": 115
+     "count": 117
     }
    }
   },
@@ -734,5 +734,5 @@
    }
   }
  },
- "updated_at": "2026-11-28T19:48:51Z"
+ "updated_at": "2026-11-29T01:56:32Z"
 }
