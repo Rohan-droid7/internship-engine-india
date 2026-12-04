@@ -1,8 +1,29 @@
 {
- "generated_at": "2026-12-03T01:53:21Z",
+ "generated_at": "2026-12-04T04:06:24Z",
  "source": "https://github.com/Rohan-droid7/internship-engine-india",
  "count": 9,
  "jobs": [
+  {
+   "id": "workday:proofpoint:/job/Hyderabad-India/AI-Research-Intern_R15075",
+   "company": "Proofpoint",
+   "title": "AI Research Intern",
+   "season": "Summer 2027",
+   "season_inferred": true,
+   "category": "Data & ML/AI",
+   "location": "Hyderabad, India",
+   "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Hyderabad-India/AI-Research-Intern_R15075",
+   "posted_at": "2026-12-04T00:00:00Z",
+   "first_seen_at": "2026-12-04T04:06:24Z",
+   "salary": null,
+   "stipend": null,
+   "estimated_stipend": null,
+   "estimated_ctc": null,
+   "pay_source": null,
+   "skills": [
+    "LLMs"
+   ],
+   "source": "workday"
+  },
   {
    "id": "workday:zebra:/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103237",
    "company": "Zebra Technologies",
@@ -59,25 +80,6 @@
    "pay_source": null,
    "skills": [],
    "source": "workday"
-  },
-  {
-   "id": "oracle:ibqbjb.fa.ocs.oraclecloud.com:161176",
-   "company": "Honeywell",
-   "title": "Intern Bachelors AI",
-   "season": "Summer 2027",
-   "season_inferred": true,
-   "category": "Data & ML/AI",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161176",
-   "posted_at": "2026-11-05",
-   "first_seen_at": "2026-11-05T10:02:20Z",
-   "salary": null,
-   "stipend": null,
-   "estimated_stipend": "₹30k–45k/mo",
-   "estimated_ctc": "9–14 LPA",
-   "pay_source": "AmbitionBox",
-   "skills": [],
-   "source": "oracle"
   },
   {
    "id": "workday:revvity:/job/Mumbai/Intern---Software-Developer_JR-045916",

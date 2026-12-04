@@ -758,6 +758,7 @@
   "oracle:ibqbjb.fa.ocs.oraclecloud.com:161176": {
     "batch": null,
     "category": "Data & ML/AI",
+    "closed_at": "2026-12-04T04:06:24Z",
     "company": "Honeywell",
     "company_slug": "ibqbjb.fa.ocs.oraclecloud.com",
     "degree": null,
@@ -767,7 +768,7 @@
     "experience": null,
     "first_seen_at": "2026-11-05T10:02:20Z",
     "id": "oracle:ibqbjb.fa.ocs.oraclecloud.com:161176",
-    "is_open": true,
+    "is_open": false,
     "last_seen_at": "2026-12-03T01:53:21Z",
     "location": "Bengaluru, Karnataka, India",
     "pay_source": "AmbitionBox",
@@ -2407,6 +2408,34 @@
     "stipend": null,
     "title": "Intern – Data Science and AI Engineering",
     "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Intern---Data-Science-and-AI-Engineering_590723"
+  },
+  "workday:proofpoint:/job/Hyderabad-India/AI-Research-Intern_R15075": {
+    "batch": null,
+    "category": "Data & ML/AI",
+    "company": "Proofpoint",
+    "company_slug": "proofpoint",
+    "degree": "B.Tech/BS",
+    "enriched_at": "2026-12-04T04:06:24Z",
+    "estimated_ctc": null,
+    "estimated_stipend": null,
+    "experience": null,
+    "first_seen_at": "2026-12-04T04:06:24Z",
+    "id": "workday:proofpoint:/job/Hyderabad-India/AI-Research-Intern_R15075",
+    "is_open": true,
+    "last_seen_at": "2026-12-04T04:06:24Z",
+    "location": "Hyderabad, India",
+    "pay_source": null,
+    "posted_at": "2026-12-04T00:00:00Z",
+    "salary": null,
+    "season": "Summer 2027",
+    "season_inferred": true,
+    "skills": [
+      "LLMs"
+    ],
+    "source": "workday",
+    "stipend": null,
+    "title": "AI Research Intern",
+    "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Hyderabad-India/AI-Research-Intern_R15075"
   },
   "workday:revvity:/job/Mumbai/AI-Applications-DevOps-Intern_JR-045766": {
     "batch": null,

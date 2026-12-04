@@ -5,7 +5,15 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://rohan-droid7.github.io/internship-engine-india/feed.xml" rel="self"/>
   <link href="https://github.com/Rohan-droid7/internship-engine-india"/>
-  <updated>2026-12-03T01:53:21Z</updated>
+  <updated>2026-12-04T04:06:24Z</updated>
+  <entry>
+    <id>urn:intern-engine:workday:proofpoint:/job/Hyderabad-India/AI-Research-Intern_R15075</id>
+    <title>Proofpoint: AI Research Intern</title>
+    <link href="https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Hyderabad-India/AI-Research-Intern_R15075"/>
+    <updated>2026-12-04T04:06:24Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Hyderabad, India · LLMs</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:workday:zebra:/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103237</id>
     <title>Zebra Technologies: 2027 (6 Month) Internship - (Bengaluru) Software Engineering</title>
@@ -29,14 +37,6 @@
     <updated>2026-11-10T12:59:39Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · Bangalore</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:ibqbjb.fa.ocs.oraclecloud.com:161176</id>
-    <title>Honeywell: Intern Bachelors AI</title>
-    <link href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161176"/>
-    <updated>2026-11-05T10:02:20Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Bengaluru, Karnataka, India · ~₹30k–45k/mo (9–14 LPA)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workday:revvity:/job/Mumbai/Intern---Software-Developer_JR-045916</id>

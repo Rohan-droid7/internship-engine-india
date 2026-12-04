@@ -4,7 +4,7 @@
 
 A self-updating engine that tracks tech internships so you don't have to. Instead of refreshing a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list, newest roles on top, refreshed automatically throughout the day.
 
-**9 open roles · 0 new this week · 5,448 companies tracked · updated Dec 03, 2026 at 01:53 UTC**
+**9 open roles · 1 new this week · 5,448 companies tracked · updated Dec 04, 2026 at 04:06 UTC**
 
 **⭐Star this repo⭐** to save it and get updates when new roles are added.
 
@@ -17,10 +17,10 @@ A self-updating engine that tracks tech internships so you don't have to. Instea
 
 | Company | Role | Category | Pay & Specs | Location | Posted | Apply |
 |---|---|---|---|---|---|---|
+| Proofpoint | AI Research Intern ~ 🆕 | Data & ML/AI | B.Tech/BS | Hyderabad, India | Dec 04, 2026 | [Apply](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Hyderabad-India/AI-Research-Intern_R15075) |
 | Zebra Technologies | 2027 (6 Month) Internship - (Bengaluru) Software Engineering | Software | — | Bengaluru, India | Nov 20, 2026 | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103237) |
 | Thales | Embedded Software Intern ~ | Software | B.Tech/BS | Bangalore | Nov 10, 2026 | [Apply](https://thales.wd3.myworkdayjobs.com/careers/job/Bangalore/Embedded-Software-Intern_R0347902) |
 | Thales | Software Intern ~ | Software | B.Tech/BS | Bangalore | Nov 10, 2026 | [Apply](https://thales.wd3.myworkdayjobs.com/careers/job/Bangalore/Software-Intern_R0347867) |
-| Honeywell | Intern Bachelors AI ~ | Data & ML/AI | ~₹30k–45k/mo (9–14 LPA) | Bengaluru, Karnataka, India | Nov 05, 2026 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161176) |
 | Revvity | Intern - Software Developer ~ | Software | — | Mumbai | Nov 05, 2026 | [Apply](https://revvity.wd103.myworkdayjobs.com/External/job/Mumbai/Intern---Software-Developer_JR-045916) |
 | Marvell | Software Engineer Intern - Master's Degree ~ | Software | ~₹45k–65k/mo (18–24 LPA)<br>M.Tech/MS | Bangalore | Oct 22, 2026 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Bangalore/Software-Engineer-Intern---Master-s-Degree_2603868) |
 | Marvell | Software Validation Intern - Master's Degree ~ | Software | ~₹45k–65k/mo (18–24 LPA)<br>B.Tech/BS | Bangalore | Oct 22, 2026 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Bangalore/Software-Validation-Intern---Master-s-Degree_2603870) |
@@ -109,6 +109,7 @@ _66 companies on the [full radar](https://rohan-droid7.github.io/internship-engi
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| Honeywell | Intern Bachelors AI | Summer 2027 | 2026-12-04 |
 | Amazon | Data Scientist I 6M Intern | Summer 2027 | 2026-12-03 |
 | Honeywell | Intern Bachelors Software Eng | Summer 2027 | 2026-12-03 |
 | Parexel | Intern Clinical Data Engineer | Summer 2027 | 2026-12-03 |
@@ -126,7 +127,6 @@ _66 companies on the [full radar](https://rohan-droid7.github.io/internship-engi
 | Honeywell | Intern Masters Embedded Eng | Summer 2027 | 2026-11-23 |
 | Honeywell | Intern Bachelors Software Eng | Summer 2027 | 2026-11-20 |
 | Zebra Technologies | 2027 (6 Month) Internship - (Bengaluru) Software Engineering | Summer 2027 | 2026-11-20 |
-| Honeywell | Intern Bachelors Software Eng | Summer 2027 | 2026-11-19 |
 
 </details>
 
@@ -145,7 +145,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 5,448 companies across 18 ATS platforms · 91% fetch success · completed in 191.8s · median detection latency 740 min · real posted dates on 100% of open roles._
+_Engine (last run): 5,448 companies across 18 ATS platforms · 79% fetch success · completed in 391.4s · median detection latency 712 min · real posted dates on 100% of open roles._
 
 ## Platforms Scraped
 
