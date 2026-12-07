@@ -1840,37 +1840,6 @@
     "title": "Software Intern",
     "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Bengaluru/Software-Intern_R4041235-1"
   },
-  "workday:gehc:/job/IND19-01-Bengaluru-EPIP-122-Phase-II/Intern-Data-Analyst_R4039422-1": {
-    "batch": null,
-    "category": "Data & ML/AI",
-    "closed_at": "2026-10-07T21:18:05Z",
-    "company": "GE Healthcare",
-    "company_slug": "gehc",
-    "degree": "B.Tech/BS",
-    "enriched_at": "2026-10-07T16:06:06Z",
-    "estimated_ctc": null,
-    "estimated_stipend": null,
-    "experience": null,
-    "first_seen_at": "2026-10-07T16:06:06Z",
-    "id": "workday:gehc:/job/IND19-01-Bengaluru-EPIP-122-Phase-II/Intern-Data-Analyst_R4039422-1",
-    "is_open": false,
-    "last_seen_at": "2026-10-07T16:06:06Z",
-    "location": "IND19-01-Bengaluru-EPIP 122 (Phase II)",
-    "pay_source": null,
-    "posted_at": "2026-10-07T00:00:00Z",
-    "salary": null,
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "skills": [
-      "Python",
-      "SQL",
-      "Tableau"
-    ],
-    "source": "workday",
-    "stipend": null,
-    "title": "Intern Data Analyst",
-    "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/IND19-01-Bengaluru-EPIP-122-Phase-II/Intern-Data-Analyst_R4039422-1"
-  },
   "workday:marvell:/job/Bangalore/AI-Intern_2604445": {
     "batch": null,
     "category": "Data & ML/AI",
