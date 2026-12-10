@@ -1,8 +1,34 @@
 {
- "generated_at": "2026-12-09T10:28:53Z",
+ "generated_at": "2026-12-10T02:41:26Z",
  "source": "https://github.com/Rohan-droid7/internship-engine-india",
- "count": 10,
+ "count": 11,
  "jobs": [
+  {
+   "id": "lever:clovirtualfashion:bc3b8583-7d1b-45ec-a109-a93517da4fe4",
+   "company": "CLO Virtual Fashion",
+   "title": "Software Development Engineer – Intern",
+   "season": "Summer 2027",
+   "season_inferred": true,
+   "category": "Software",
+   "location": "Bengaluru",
+   "url": "https://jobs.lever.co/clovirtualfashion/bc3b8583-7d1b-45ec-a109-a93517da4fe4",
+   "posted_at": "2026-12-09T10:38:37Z",
+   "first_seen_at": "2026-12-10T02:41:26Z",
+   "salary": null,
+   "stipend": null,
+   "estimated_stipend": null,
+   "estimated_ctc": null,
+   "pay_source": null,
+   "skills": [
+    "Python",
+    "Java",
+    "TypeScript",
+    "JavaScript",
+    "LLMs",
+    "Git"
+   ],
+   "source": "lever"
+  },
   {
    "id": "greenhouse:scopely:5448997008",
    "company": "Scopely",
