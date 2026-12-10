@@ -1,8 +1,27 @@
 {
- "generated_at": "2026-12-10T02:41:26Z",
+ "generated_at": "2026-12-10T17:57:46Z",
  "source": "https://github.com/Rohan-droid7/internship-engine-india",
- "count": 11,
+ "count": 12,
  "jobs": [
+  {
+   "id": "oracle:ibqbjb.fa.ocs.oraclecloud.com:163665",
+   "company": "Honeywell",
+   "title": "Intern Bachelors Embedded Eng",
+   "season": "Summer 2027",
+   "season_inferred": true,
+   "category": "Software",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163665",
+   "posted_at": "2026-12-10",
+   "first_seen_at": "2026-12-10T17:57:46Z",
+   "salary": null,
+   "stipend": null,
+   "estimated_stipend": "₹30k–45k/mo",
+   "estimated_ctc": "9–14 LPA",
+   "pay_source": "AmbitionBox",
+   "skills": [],
+   "source": "oracle"
+  },
   {
    "id": "lever:clovirtualfashion:bc3b8583-7d1b-45ec-a109-a93517da4fe4",
    "company": "CLO Virtual Fashion",
