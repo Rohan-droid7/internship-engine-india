@@ -1,27 +1,8 @@
 {
- "generated_at": "2026-12-11T09:03:36Z",
+ "generated_at": "2026-12-12T02:28:47Z",
  "source": "https://github.com/Rohan-droid7/internship-engine-india",
- "count": 12,
+ "count": 10,
  "jobs": [
-  {
-   "id": "oracle:ibqbjb.fa.ocs.oraclecloud.com:163665",
-   "company": "Honeywell",
-   "title": "Intern Bachelors Embedded Eng",
-   "season": "Summer 2027",
-   "season_inferred": true,
-   "category": "Software",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163665",
-   "posted_at": "2026-12-10",
-   "first_seen_at": "2026-12-10T17:57:46Z",
-   "salary": null,
-   "stipend": null,
-   "estimated_stipend": "₹30k–45k/mo",
-   "estimated_ctc": "9–14 LPA",
-   "pay_source": "AmbitionBox",
-   "skills": [],
-   "source": "oracle"
-  },
   {
    "id": "lever:clovirtualfashion:bc3b8583-7d1b-45ec-a109-a93517da4fe4",
    "company": "CLO Virtual Fashion",
@@ -47,25 +28,6 @@
     "Git"
    ],
    "source": "lever"
-  },
-  {
-   "id": "greenhouse:scopely:5448997008",
-   "company": "Scopely",
-   "title": "Intern - QA Engineer - Royal Lounge Casino",
-   "season": "Summer 2027",
-   "season_inferred": true,
-   "category": "Software",
-   "location": "IN - Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/scopely/jobs/5448997008?gh_jid=5448997008",
-   "posted_at": "2026-12-08T00:04:47-05:00",
-   "first_seen_at": "2026-12-08T10:27:23Z",
-   "salary": null,
-   "stipend": null,
-   "estimated_stipend": null,
-   "estimated_ctc": null,
-   "pay_source": null,
-   "skills": [],
-   "source": "greenhouse"
   },
   {
    "id": "workday:proofpoint:/job/Hyderabad-India/AI-Research-Intern_R15075",
