@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T04:38:23Z",
+ "generated_at": "2026-12-18T12:22:03Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/Rohan-droid7/internship-engine-india",
  "companies": [
@@ -617,7 +617,7 @@
    "days_until": -166,
    "status": "dropped",
    "url": "",
-   "note": ""
+   "note": "opens ~Aug-Sep"
   },
   {
    "company": "Tower Research Capital",
@@ -631,7 +631,7 @@
    "days_until": -166,
    "status": "dropped",
    "url": "",
-   "note": "opens ~Aug-Sep"
+   "note": ""
   },
   {
    "company": "Northrop Grumman",
@@ -687,7 +687,7 @@
    "days_until": -158,
    "status": "dropped",
    "url": "",
-   "note": "opens fall, closes early Feb"
+   "note": ""
   },
   {
    "company": "Hudson River Trading",
@@ -699,6 +699,20 @@
    "source": "engine",
    "expected": "2026-07-13",
    "days_until": -158,
+   "status": "dropped",
+   "url": "",
+   "note": "opens fall, closes early Feb"
+  },
+  {
+   "company": "Five Rings",
+   "last_cycle_posted": "",
+   "posted_on": "2026-07-14",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-07-14",
+   "days_until": -157,
    "status": "dropped",
    "url": "",
    "note": ""
@@ -716,20 +730,6 @@
    "status": "dropped",
    "url": "",
    "note": "opens ~Aug, very early"
-  },
-  {
-   "company": "Five Rings",
-   "last_cycle_posted": "",
-   "posted_on": "2026-07-14",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-07-14",
-   "days_until": -157,
-   "status": "dropped",
-   "url": "",
-   "note": ""
   },
   {
    "company": "The Trade Desk",
