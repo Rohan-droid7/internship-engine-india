@@ -1,27 +1,8 @@
 {
- "generated_at": "2026-12-24T01:18:56Z",
+ "generated_at": "2026-12-24T09:59:56Z",
  "source": "https://github.com/Rohan-droid7/internship-engine-india",
- "count": 10,
+ "count": 9,
  "jobs": [
-  {
-   "id": "oracle:ibqbjb.fa.ocs.oraclecloud.com:164588",
-   "company": "Honeywell",
-   "title": "Intern Bachelors AI",
-   "season": "Summer 2027",
-   "season_inferred": true,
-   "category": "Data & ML/AI",
-   "location": "Pune, Maharashtra, India",
-   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164588",
-   "posted_at": "2026-12-23",
-   "first_seen_at": "2026-12-23T18:50:53Z",
-   "salary": null,
-   "stipend": null,
-   "estimated_stipend": "₹30k–45k/mo",
-   "estimated_ctc": "9–14 LPA",
-   "pay_source": "AmbitionBox",
-   "skills": [],
-   "source": "oracle"
-  },
   {
    "id": "amazon:amazon:10627610",
    "company": "Amazon",
