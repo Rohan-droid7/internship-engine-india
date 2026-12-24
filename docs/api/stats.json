@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T18:50:53Z",
- "duration_seconds": 109.5,
+ "generated_at": "2026-12-24T01:18:56Z",
+ "duration_seconds": 260.7,
  "companies_total": 5448,
  "companies_by_source": {
   "greenhouse": 1166,
@@ -22,18 +22,21 @@
   "eightfold": 1,
   "wellfound": 1
  },
- "quarantined": 1771,
- "fetched_ok": 3502,
+ "quarantined": 1677,
+ "fetched_ok": 3596,
  "fetch_errors": 175,
  "errors_by_source": {
-  "workday": 94,
-  "greenhouse": 80,
-  "lever": 1
+  "lever": 2,
+  "greenhouse": 4,
+  "workday": 116,
+  "ashby": 5,
+  "rippling": 1,
+  "workable": 47
  },
- "fetch_success_rate": 0.952,
+ "fetch_success_rate": 0.954,
  "roles_matched": 2,
  "roles_cycle_inferred": 2,
- "dropped_no_year_in_title": 313,
+ "dropped_no_year_in_title": 324,
  "dropped_offcycle_by_text": 19,
  "roles_by_source": {
   "amazon": 1,
@@ -46,10 +49,10 @@
   "India": 2
  },
  "posted_date_coverage": 1.0,
- "enriched_this_run": 1,
- "enrichment_detail_fetches": 1,
+ "enriched_this_run": 0,
+ "enrichment_detail_fetches": 0,
  "purged_this_run": 0,
- "new_this_run": 1,
+ "new_this_run": 0,
  "open_total": 10,
  "detection_latency": {
   "median_minutes": 773.3,
